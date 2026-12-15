@@ -10,8 +10,7 @@
 
   <br/>
 
-  <h1>Hi, I'm Nitish Pal 👋</h1>
-
+  <h1>Hi, I'm Nitish Pal </h1>
   <h3>Aspiring AI Engineer | AI & ML | Agentic AI | Developer</h3>
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence;Building+AI-Powered+Applications;Learning+Python+%26+Agentic+AI;Exploring+RAG+%26+MCP;Turning+Ideas+Into+Real+Projects" alt="Typing animation" />
@@ -87,14 +86,72 @@ I'm interested in understanding how intelligent systems work and building practi
   <img src="https://skillicons.dev/icons?i=supabase,sqlite,git,github,vscode" alt="Developer tools" />
 </p>
 
-### AI & Emerging Technologies
+---
+
+## 🤖 AI Tools & Technologies
+
+### 1. AI Assistants & LLM Platforms
 
 <p>
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-Exploring-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Agentic_AI-Learning-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-Exploring-0F766E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MCP-Exploring-475569?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 </p>
+
+### 2. AI Coding & Development
+
+<p>
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Lovable-FF4F8B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge" />
+</p>
+
+### 3. AI Agents & Orchestration
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CrewAI-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LlamaIndex-6B46C1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-2563EB?style=for-the-badge" />
+</p>
+
+### 4. RAG, Vector Databases & AI Evaluation
+
+<p>
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ragas-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge" />
+</p>
+
+### 5. AI Automation & Workflow Tools
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=microsoftpowerautomate&logoColor=white" />
+</p>
+
+### 6. Design & Content Creation
+
+<p>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+</p>
+
+### 7. API Development & Testing
+
+<p>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+</p>
+
+> Note: These categories represent my AI tool ecosystem and learning interests. Tools are at different stages of exploration and practical use.
 
 ---
 
@@ -113,9 +170,6 @@ An AI memory system MVP exploring memory-aware chat, authentication, long-term m
 **Tech:** Next.js · TypeScript · Supabase · pgvector
 
 [![Repository](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Nitishxai/nitishxai-memory-engine)
-[![Live App](https://img.shields.io/badge/Live_App-Visit-38BDF8?style=for-the-badge&logo=vercel)](https://nitishxai-memory-engine.vercel.app)
-
----
 
 ### 🤝 02. HackMate
 
@@ -132,8 +186,6 @@ An AI-powered hackathon team finder that helps students and developers discover 
 [![Repository](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Nitishxai/HackMate)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-38BDF8?style=for-the-badge&logo=vercel)](https://hackmate-navy.vercel.app)
 
----
-
 ### 🏪 03. Dukaan Saathi AI
 
 A voice-assisted billing and inventory application designed for Indian grocery stores.
@@ -148,11 +200,7 @@ A voice-assisted billing and inventory application designed for Indian grocery s
 
 [![Repository](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Nitishxai/dukaan-saathi-ai)
 
----
-
 ### 🌐 04. More Projects & Experiments
-
-Explore my other projects and experiments:
 
 - [Nitish-PAL — Developer Portfolio](https://github.com/Nitishxai/Nitish-PAL)
 - [Universal Developer MCP](https://github.com/Nitishxai/universal-developer-mcp)
@@ -179,7 +227,7 @@ Explore my other projects and experiments:
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nitishxai&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nitishxai&bg_color=1a1b27&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="100%" alt="NitishXAI GitHub Contribution Graph" />
 
 </div>
 
